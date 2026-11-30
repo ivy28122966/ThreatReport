@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🛡️ 資安威脅情資日報｜2026-11-30</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<div class="header-inner">
+  <div class="header-brand">
+    <div class="header-icon">🛡️</div>
+    <div>
+      <div class="header-title">資安威脅情資日報</div>
+      <div class="header-sub">Cyber Threat Intelligence Daily Report</div>
+    </div>
+  </div>
+  <div class="header-meta">
+    <span class="badge badge-date">🗓️ 2026-11-30</span>
+    <span class="badge badge-live">LIVE THREAT FEED</span>
+  </div>
+</div>
+</header>
+
+<main class="container">
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow">☕ 今日威脅態勢 · 2026-11-30</div>
+      <h1 class="hero-heading">2026-11-30 日報</h1>
+      <p class="hero-desc">
+        本次彙整 2 則情資，其中 1 則屬高風險等級，
+        共涉及 1 項 CVE。
+      </p>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-box"><div class="stat-num" style="color:var(--purple)">2</div><div class="stat-label">重點情資</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--orange)">1</div><div class="stat-label">高風險事件</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--red)">1</div><div class="stat-label">CVE</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="threat-bar">
+  <span class="threat-label">今日威脅等級</span>
+  <div class="threat-levels">
+    <div class="tl tl-critical is-active">🔴 CRITICAL</div>
+    <div class="tl tl-high ">🟠 HIGH</div>
+    <div class="tl tl-medium ">🟡 MEDIUM</div>
+    <div class="tl tl-low ">🟢 LOW</div>
+    <div class="tl tl-info ">🔵 INFO</div>
+  </div>
+</div>
+
+<div class="layout-wrapper">
+<div class="main-column">
+
+
+<section class="report-section" id="section-other">
+  <div class="section-header">
+    <div class="section-icon" style="background:rgba(88,166,255,.16)">📰</div>
+    <h2 class="section-title">其他</h2>
+    <span class="section-count">2 則</span>
+  </div>
+
+  <div class="card-grid">
+  
+    <article id="card-0" class="card severity-info">
+      <div class="card-tags">
+        <span class="tag tag-info">INFO</span>
+        <span class="tag tag-info">其他</span><span class="tag tag-info">Android</span><span class="tag tag-info">銀行木馬</span>
+      </div>
+
+      <h3 class="card-title">
+        <a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html" target="_blank" rel="noopener noreferrer">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a>
+      </h3>
+
+      <div class="card-meta">
+        <span>📰 The Hacker News</span>
+        <span class="separator">·</span>
+        <span>The Hacker News</span>
+        <span class="separator">·</span>
+        <span>2026-11-30</span>
+      </div>
+
+      <div class="card-body">
+        <p>CloudSEK 揭露一款名為 Godfather Tech(教父科技)的 Android 銀行與加密貨幣惡意程式,設計用於冒充 56 個國家與地區的 182 家銀行,以及 38 個加密貨幣與支付平台。研究人員是在發現一個外洩的資料夾(含開發檔案)後得出此發現,並指出這是一項商業化的惡意程式服務。</p><p>來源摘要被截斷,未提供感染途徑、受影響版本、IOC 或 CVE 等細節;標題提到利用 AI 篩選高資產受害者,但提供的內容未能證實其運作方式。因資料不足,風險等級暫列 info,並非代表低風險。</p>
+      </div>
+
+      <div class="advisory-box advisory-info">
+        <div class="advisory-title">🔔 建議行動</div>
+        <ul>
+          <li>提醒使用者與員工僅從官方應用程式商店安裝金融與加密貨幣 App,並避免授予不明 App 無障礙服務等高權限。</li><li>閱讀 CloudSEK 完整報告以取得 IOC 與偵測規則後,再納入行動裝置管理(MDM)與端點偵測的規則。</li>
+        </ul>
+      </div>
+
+      <div class="card-footer">
+        <a class="read-more" href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+      </div>
+    </article>
+  
+    <article id="card-1" class="card severity-critical">
+      <div class="card-tags">
+        <span class="tag tag-critical">CRITICAL</span>
+        <span class="tag tag-info">其他</span><span class="tag tag-info">漏洞</span><span class="tag tag-info">Erlang/OTP</span><span class="tag tag-info">TLS</span>
+      </div>
+
+      <h3 class="card-title">
+        <a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" target="_blank" rel="noopener noreferrer">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a>
+      </h3>
+
+      <div class="card-meta">
+        <span>📰 The Hacker News</span>
+        <span class="separator">·</span>
+        <span>The Hacker News</span>
+        <span class="separator">·</span>
+        <span>2026-11-30</span>
+      </div>
+
+      <div class="card-body">
+        <p>Erlang/OTP 的 TLS 用戶端實作被揭露存在嚴重漏洞,編號 CVE-2026-124286,CVSS 為 9.1。攻擊者可能藉此冒充合法的 HTTPS/TLS 伺服器並攔截加密通訊;來源指出受影響情境為已設定完整伺服器驗證的 Erlang/OTP TLS 用戶端。</p><p>來源摘要被截斷,未提供受影響版本、修補版本、KEV 狀態或實際利用情形,這些均標示為未提及,無法驗證。</p>
+      </div>
+
+      <div class="advisory-box advisory-critical">
+        <div class="advisory-title">🔔 建議行動</div>
+        <ul>
+          <li>盤點環境中使用 Erlang/OTP TLS 用戶端的服務(含 RabbitMQ 等相依應用),並確認版本。</li><li>查閱官方公告取得修補版本後儘速升級;修補前評估對外連線的風險,必要時限制其連線對象。</li>
+        </ul>
+      </div>
+
+      <div class="card-footer">
+        <a class="read-more" href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+      </div>
+    </article>
+  
+  </div>
+
+  
+  
+  <div class="cve-table-wrap">
+    <table>
+      <thead>
+        <tr><th>CVE ID</th><th>廠商 / 產品</th><th>CVSS</th><th>KEV / 狀態</th><th>來源</th></tr>
+      </thead>
+      <tbody>
+        
+          
+          <tr>
+            <td><span class="cve-id">CVE-2026-124286</span></td>
+            <td>The Hacker News</td>
+            <td><span class="cvss-badge">9.1</span></td>
+            <td>未提及</td>
+            <td><a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" target="_blank" rel="noopener noreferrer">The Hacker News</a></td>
+          </tr>
+          
+        
+      </tbody>
+    </table>
+  </div>
+  
+</section>
+
+
+<section class="analyst-note" id="analyst-note">
+  <div class="analyst-header">
+    <div class="analyst-avatar">🧠</div>
+    <div>
+      <div class="analyst-name">威脅情資分析師總評</div>
+      <div class="analyst-role">Senior CTI Analyst — Daily Brief 2026-11-30</div>
+    </div>
+  </div>
+
+  <p><strong>當日重點：</strong>今日兩篇來源:Erlang/OTP TLS 用戶端漏洞(CVE-2026-124286,CVSS 9.1)為最高風險;另有 Godfather Tech Android 銀行惡意程式的研究揭露。</p>
+  <p><strong>防禦盲點：</strong>兩篇來源摘要均被截斷,缺少受影響版本、修補版本、KEV 狀態與 IOC,沒有足夠資料驗證實際利用情形與影響範圍。Godfather 一篇因資料不足列為 info,不代表低風險。</p>
+  <p><strong>IOC 偵測與獵捕意義：</strong>來源資料未提供任何 IOC,未進行也無法進行外部查核;需取得 CloudSEK 完整報告後再行比對。</p>
+
+  
+  <p><strong>優先行動清單：</strong></p>
+  <ol class="action-list">
+    <li>[P0] 24 小時內:盤點並確認使用 Erlang/OTP TLS 用戶端的系統與版本,查閱官方公告並排定修補。</li><li>[P1] 72 小時內:取得 CloudSEK 報告中的 IOC,納入行動端與郵件/網路偵測規則。</li><li>[P2] 一週內:向使用者宣導僅從官方商店安裝金融與加密貨幣 App。</li>
+  </ol>
+  
+</section>
+
+</div>
+
+<aside class="tree-sidebar">
+  <div class="tree-header">
+    <span>📑 情資索引目錄</span>
+    <span class="badge badge-date">NAV TREE</span>
+  </div>
+  <ul class="tree-list">
+    
+    <li class="tree-section-node is-open">
+      <a class="tree-section-link" href="#section-other">📰 其他</a>
+      <ul class="tree-card-list">
+        
+        <li><a class="tree-card-link" href="#card-0">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a></li>
+        
+        <li><a class="tree-card-link" href="#card-1">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a></li>
+        
+      </ul>
+    </li>
+    
+    <li class="tree-section-node">
+      <a class="tree-section-link" href="#analyst-note">🧠 威脅情資分析師總評</a>
+    </li>
+  </ul>
+</aside>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">🛡️ 資安威脅情資日報</div>
+  <div class="footer-text">本報告彙整自公開威脅情資來源，經 LLM 自動摘要產生<br>僅供資安專業人員參考</div>
+  <div class="footer-tlp">TLP:CLEAR — 可自由分享</div>
+</footer>
+
+</body>
+</html>
