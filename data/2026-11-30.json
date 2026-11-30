@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-30",
+  "stats": {
+    "total": 2,
+    "high_risk": 1,
+    "cve_count": 1
+  },
+  "threat_level": "critical",
+  "sections": [
+    {
+      "id": "section-other",
+      "title": "其他",
+      "icon": "📰",
+      "cards": [
+        {
+          "anchor": "card-0",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "其他",
+            "Android",
+            "銀行木馬"
+          ],
+          "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+          "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-11-30",
+          "paragraphs": [
+            "CloudSEK 揭露一款名為 Godfather Tech(教父科技)的 Android 銀行與加密貨幣惡意程式,設計用於冒充 56 個國家與地區的 182 家銀行,以及 38 個加密貨幣與支付平台。研究人員是在發現一個外洩的資料夾(含開發檔案)後得出此發現,並指出這是一項商業化的惡意程式服務。",
+            "來源摘要被截斷,未提供感染途徑、受影響版本、IOC 或 CVE 等細節;標題提到利用 AI 篩選高資產受害者,但提供的內容未能證實其運作方式。因資料不足,風險等級暫列 info,並非代表低風險。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "提醒使用者與員工僅從官方應用程式商店安裝金融與加密貨幣 App,並避免授予不明 App 無障礙服務等高權限。",
+            "閱讀 CloudSEK 完整報告以取得 IOC 與偵測規則後,再納入行動裝置管理(MDM)與端點偵測的規則。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-1",
+          "severity": "critical",
+          "severity_label": "CRITICAL",
+          "tags": [
+            "其他",
+            "漏洞",
+            "Erlang/OTP",
+            "TLS"
+          ],
+          "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+          "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-11-30",
+          "paragraphs": [
+            "Erlang/OTP 的 TLS 用戶端實作被揭露存在嚴重漏洞,編號 CVE-2026-124286,CVSS 為 9.1。攻擊者可能藉此冒充合法的 HTTPS/TLS 伺服器並攔截加密通訊;來源指出受影響情境為已設定完整伺服器驗證的 Erlang/OTP TLS 用戶端。",
+            "來源摘要被截斷,未提供受影響版本、修補版本、KEV 狀態或實際利用情形,這些均標示為未提及,無法驗證。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "盤點環境中使用 Erlang/OTP TLS 用戶端的服務(含 RabbitMQ 等相依應用),並確認版本。",
+            "查閱官方公告取得修補版本後儘速升級;修補前評估對外連線的風險,必要時限制其連線對象。"
+          ],
+          "cve_ids": [
+            "CVE-2026-124286"
+          ],
+          "cvss": "9.1",
+          "kev_status": "未提及"
+        }
+      ]
+    }
+  ],
+  "analyst_note": {
+    "highlight": "今日兩篇來源:Erlang/OTP TLS 用戶端漏洞(CVE-2026-124286,CVSS 9.1)為最高風險;另有 Godfather Tech Android 銀行惡意程式的研究揭露。",
+    "blind_spot": "兩篇來源摘要均被截斷,缺少受影響版本、修補版本、KEV 狀態與 IOC,沒有足夠資料驗證實際利用情形與影響範圍。Godfather 一篇因資料不足列為 info,不代表低風險。",
+    "ioc_note": "來源資料未提供任何 IOC,未進行也無法進行外部查核;需取得 CloudSEK 完整報告後再行比對。",
+    "actions": [
+      "[P0] 24 小時內:盤點並確認使用 Erlang/OTP TLS 用戶端的系統與版本,查閱官方公告並排定修補。",
+      "[P1] 72 小時內:取得 CloudSEK 報告中的 IOC,納入行動端與郵件/網路偵測規則。",
+      "[P2] 一週內:向使用者宣導僅從官方商店安裝金融與加密貨幣 App。"
+    ]
+  }
+}
