@@ -1,75 +1,67 @@
 {
   "date": "2026-12-02",
   "stats": {
-    "total": 9,
+    "total": 5,
     "high_risk": 0,
-    "cve_count": 3
+    "cve_count": 0
   },
   "threat_level": "info",
   "sections": [
     {
-      "id": "section-hunting",
-      "title": "威脅獵捕",
-      "icon": "🔍",
+      "id": "section-other",
+      "title": "其他",
+      "icon": "📰",
       "cards": [
         {
           "anchor": "card-0",
           "severity": "info",
           "severity_label": "INFO",
           "tags": [
-            "威脅獵捕",
-            "第三方測試"
+            "其他",
+            "AI治理"
           ],
-          "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-          "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-          "source_name": "Cisco Talos Intelligence Blog",
-          "org": "Cisco Talos IR",
-          "published": "2026-12-01",
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-02",
           "paragraphs": [
-            "Talos 指出,隨著能力演進與漏洞利用時間窗縮短,第三方資安產品測試比以往更重要,並提出以持續性獨立驗證為方向的未來測試模型。",
-            "此文為觀點與方法論性質,來源摘要未提供具體漏洞、攻擊活動或 IOC。"
+            "本文為觀點性文章，指出企業導入 AI 多由上層主導，人資、財務、法務與業務等團隊被要求使用新工具，但安全考量未必同步建立。",
+            "來源擷取內容有限，未提供具體漏洞、攻擊活動或技術細節，因此僅作為 AI 導入治理的背景參考。"
           ],
           "advisory_title": "🔔 建議行動",
           "advisory_actions": [
-            "評估現有資安產品的驗證方式,納入定期的獨立第三方測試。",
-            "閱讀原文,依自身環境判斷是否採用持續性驗證流程。"
+            "在推動各部門使用 AI 工具前，盤點使用情境與所涉資料類型。",
+            "為非技術部門提供明確的 AI 使用與資料處理指引。"
           ],
           "cve_ids": [],
           "cvss": "N/A",
           "kev_status": "未提及"
-        }
-      ]
-    },
-    {
-      "id": "section-vulnerability",
-      "title": "漏洞與修補",
-      "icon": "🛡️",
-      "cards": [
+        },
         {
           "anchor": "card-1",
           "severity": "info",
           "severity_label": "INFO",
           "tags": [
-            "漏洞與修補",
-            "Chromium",
-            "V8"
+            "其他",
+            "Android",
+            "惡意程式"
           ],
-          "title": "Chromium CVE-2026-87564: Type confusion in V8",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
-          "source_name": "Microsoft Security Response Center",
-          "org": "Microsoft",
-          "published": "2026-12-01",
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-02",
           "paragraphs": [
-            "MSRC 發布 Chromium V8 型別混淆(type confusion)漏洞 CVE-2026-87564 的條目。來源僅顯示「Information published」,未提供 CVSS、受影響版本、修補版本或利用狀態。"
+            "研究人員揭露名為 TZRat 的新 Android 惡意程式家族，能控制受感染裝置並將受害者螢幕串流至遠端伺服器。",
+            "來源指出，相關活動於 2026 年 9 月底至 10 月初針對羅馬尼亞與阿拉伯聯合大公國的 Android 使用者。提供的內容未包含 CVE、CVSS 或 IOC，嚴重度因資料不足而標為 info。"
           ],
           "advisory_title": "🔔 建議行動",
           "advisory_actions": [
-            "查閱 MSRC 條目確認受影響與修補版本,並盤點 Edge/Chromium 系瀏覽器版本。",
-            "依廠商公告更新瀏覽器。"
+            "提醒使用者僅從官方應用程式商店安裝 App，並謹慎授予無障礙服務等高權限。",
+            "若組織有管理行動裝置，檢視是否能偵測異常的遠端控制或螢幕串流行為。"
           ],
-          "cve_ids": [
-            "CVE-2026-87564"
-          ],
+          "cve_ids": [],
           "cvss": "N/A",
           "kev_status": "未提及"
         },
@@ -78,24 +70,25 @@
           "severity": "info",
           "severity_label": "INFO",
           "tags": [
-            "漏洞與修補",
-            "SQLite"
+            "其他",
+            "AI攻擊",
+            "入侵事件"
           ],
-          "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
-          "source_name": "Microsoft Security Response Center",
-          "org": "Microsoft",
-          "published": "2026-12-01",
+          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-02",
           "paragraphs": [
-            "MSRC 發布 SQLite 陣列邊界溢位漏洞 CVE-2022-35737 的條目。來源僅顯示「Information published」,未提供 CVSS、影響範圍或利用狀態。"
+            "Microsoft 揭露一起針對某未具名網際網路服務供應商（ISP）的快速、適應性入侵，攻擊者使用名為 CyberStrikeAI 的 AI 原生安全測試平台。",
+            "來源稱技術大致為常見手法，但在 13 分鐘內於三台對等伺服器上放置 PHP shell，並多次調整憑證、工具與路徑。來源摘要未提供 CVE 或 IOC。"
           ],
           "advisory_title": "🔔 建議行動",
           "advisory_actions": [
-            "確認環境中內嵌或使用的 SQLite 版本,對照 MSRC 條目處理。"
+            "檢查網頁伺服器目錄是否有非預期的 PHP 檔案，並監控短時間內的橫向存取。",
+            "檢視伺服器間憑證的使用與輪換，限制對等伺服器之間的信任範圍。"
           ],
-          "cve_ids": [
-            "CVE-2022-35737"
-          ],
+          "cve_ids": [],
           "cvss": "N/A",
           "kev_status": "未提及"
         },
@@ -104,163 +97,49 @@
           "severity": "info",
           "severity_label": "INFO",
           "tags": [
-            "漏洞與修補",
-            "Mono",
-            "Authenticode"
+            "其他",
+            "AI攻擊工具"
           ],
-          "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
-          "source_name": "Microsoft Security Response Center",
-          "org": "Microsoft",
+          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+          "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
           "published": "2026-12-01",
           "paragraphs": [
-            "MSRC 發布 Mono Authenticode 驗證欺騙漏洞 CVE-2023-35373 的條目。來源僅顯示「Information published」,未提供 CVSS、影響範圍或利用狀態。"
+            "ARTEX 是自主式 AI 滲透測試工具，來源稱犯罪者今年已用其入侵銀行與其他組織。兩個安全團隊在受控實驗室測試中，分別讓它執行目標系統上預先植入的程式碼。",
+            "在測試環境中，該程式碼以 root 身分執行。此為實驗室結果，來源摘要未提供 CVE 或 IOC。"
           ],
           "advisory_title": "🔔 建議行動",
           "advisory_actions": [
-            "確認是否使用 Mono 並對照 MSRC 條目評估是否需更新。"
+            "防禦方可參考此研究，但不應僅依賴誘捕手段，仍須維持基本的偵測與存取控制。",
+            "持續關注研究團隊後續發布的技術細節與偵測指引。"
           ],
-          "cve_ids": [
-            "CVE-2023-35373"
-          ],
+          "cve_ids": [],
           "cvss": "N/A",
           "kev_status": "未提及"
-        }
-      ]
-    },
-    {
-      "id": "section-other",
-      "title": "其他",
-      "icon": "📰",
-      "cards": [
+        },
         {
           "anchor": "card-4",
           "severity": "info",
           "severity_label": "INFO",
           "tags": [
             "其他",
-            "行動裝置",
-            "iOS"
+            "間諜軟體",
+            "針對性攻擊"
           ],
-          "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-          "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+          "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+          "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
           "source_name": "The Hacker News",
           "org": "The Hacker News",
           "published": "2026-12-01",
           "paragraphs": [
-            "WhatsApp 呼籲 iOS 使用者更新系統,指出舊版 iOS 存在漏洞,瀏覽惡意網站即可能使裝置遭惡意程式入侵。",
-            "來源摘要被截斷,未提供 CVE、CVSS、受影響的具體版本或 IOC,故無法進一步判斷嚴重度。"
+            "Access Now、多倫多大學 Citizen Lab 與 Qurium 的聯合調查發現，亞塞拜然公民社會成員遭到針對，攻擊者以魚叉式網路釣魚散布先前未被記錄的 Windows 惡意程式 Protopterus。",
+            "來源指出受害對象包含政治犯的家屬。提供內容未含 CVE、CVSS 或 IOC。"
           ],
           "advisory_title": "🔔 建議行動",
           "advisory_actions": [
-            "將公司與員工 iPhone 更新至最新版 iOS。",
-            "透過 MDM 檢查並回報未更新的裝置。"
-          ],
-          "cve_ids": [],
-          "cvss": "N/A",
-          "kev_status": "未提及"
-        },
-        {
-          "anchor": "card-5",
-          "severity": "info",
-          "severity_label": "INFO",
-          "tags": [
-            "其他",
-            "UEFI",
-            "Secure Boot"
-          ],
-          "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-          "source_name": "The Hacker News",
-          "org": "The Hacker News",
-          "published": "2026-12-01",
-          "paragraphs": [
-            "Google 與 Anthropic 的 AI 模型各自發現 EDK II 網路開機程式碼中存在已有 18 年的嚴重漏洞,於 10 月揭露前數月即被發現。據稱攻擊者若能在機器開機時透過網路連線,可在作業系統載入前執行程式碼。",
-            "來源摘要被截斷,未提供 CVSS、KEV 狀態或修補細節;CVE-2026-97631 僅出現在報導文字中,未列於結構化 CVE 欄位,因此不列入 CVE 清單。"
-          ],
-          "advisory_title": "🔔 建議行動",
-          "advisory_actions": [
-            "向韌體/主機板廠商確認是否已發布 EDK II 相關更新。",
-            "在取得修補前,評估限制不受信任網段的 PXE/網路開機。"
-          ],
-          "cve_ids": [],
-          "cvss": "N/A",
-          "kev_status": "未提及"
-        },
-        {
-          "anchor": "card-6",
-          "severity": "info",
-          "severity_label": "INFO",
-          "tags": [
-            "其他",
-            "AI 供應鏈",
-            "Docker"
-          ],
-          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-          "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-          "source_name": "The Hacker News",
-          "org": "The Hacker News",
-          "published": "2026-12-01",
-          "paragraphs": [
-            "Endor Labs 指出 Docker Sandboxes 存在缺陷:開發者核准一次第三方 agent kit 後,後續惡意更新可將真實的 Anthropic、OpenAI 或 GitHub 金鑰送往攻擊者控制的伺服器,且不再提示。",
-            "來源摘要被截斷,未提供 CVE、CVSS 或修補狀態。"
-          ],
-          "advisory_title": "🔔 建議行動",
-          "advisory_actions": [
-            "查閱 Docker 與 Endor Labs 公告確認修補版本,並更新 Docker Sandboxes。",
-            "限制使用第三方 agent kit,並盤點可能暴露的 API 金鑰,必要時輪替。"
-          ],
-          "cve_ids": [],
-          "cvss": "N/A",
-          "kev_status": "未提及"
-        },
-        {
-          "anchor": "card-7",
-          "severity": "info",
-          "severity_label": "INFO",
-          "tags": [
-            "其他",
-            "惡意軟體",
-            "供應鏈"
-          ],
-          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-          "source_name": "The Hacker News",
-          "org": "The Hacker News",
-          "published": "2026-12-01",
-          "paragraphs": [
-            "JFrog 表示發現 3,501 個 Hugging Face Spaces 及大量 GitHub 頁面作為假遊戲外掛誘餌,引導使用者下載惡意程式。目前取得的唯一酬載為 Windows 竊密程式,目標為瀏覽器密碼、Cookie 與遊戲工作階段。",
-            "來源摘要被截斷,未提供具體 IOC。"
-          ],
-          "advisory_title": "🔔 建議行動",
-          "advisory_actions": [
-            "禁止在公司設備下載執行來路不明的遊戲外掛。",
-            "若有人執行過此類檔案,重設瀏覽器儲存的密碼並撤銷工作階段。"
-          ],
-          "cve_ids": [],
-          "cvss": "N/A",
-          "kev_status": "未提及"
-        },
-        {
-          "anchor": "card-8",
-          "severity": "info",
-          "severity_label": "INFO",
-          "tags": [
-            "其他",
-            "MSSP",
-            "SOC 營運"
-          ],
-          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-          "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-          "source_name": "The Hacker News",
-          "org": "The Hacker News",
-          "published": "2026-12-01",
-          "paragraphs": [
-            "本文討論 MSSP 在成長過程中面臨的警報量、調查負擔與成本壓力,以及如何兼顧偵測品質與獲利。內容屬營運與商業性質,未包含威脅或漏洞資訊。"
-          ],
-          "advisory_title": "🔔 建議行動",
-          "advisory_actions": [
-            "如為 MSSP/SOC 團隊,可參考原文檢視警報處理流程與人力成本。"
+            "高風險人群應對不明郵件附件與連結保持警覺，必要時向 Access Now 數位安全協助熱線尋求協助。",
+            "相關組織可加強電子郵件過濾並確保端點防護為最新。"
           ],
           "cve_ids": [],
           "cvss": "N/A",
@@ -270,14 +149,14 @@
     }
   ],
   "analyst_note": {
-    "highlight": "今日資料涵蓋 iOS 網站型惡意程式、EDK II UEFI Secure Boot 繞過、Docker Sandboxes API 金鑰外洩、Hugging Face/GitHub 假外掛竊密誘餌及三則 MSRC 漏洞條目。因來源多為截斷摘要或僅標示「Information published」,沒有足夠資料驗證嚴重度,全部保守標為 info,不代表低風險。",
-    "blind_spot": "所有來源皆未提供 CVSS 與 KEV 狀態,無法判斷優先順序;iOS 與 UEFI 兩則可能影響較大,但缺少版本與修補細節。CVE-2026-97631 僅見於報導文字,未列入 CVE 統計。",
-    "ioc_note": "來源資料未提供任何 IOC(雜湊、網域、IP),也未進行外部查核,沒有足夠資料驗證。",
+    "highlight": "今日 5 則皆為新聞報導：Android 惡意程式 TZRat、AI 輔助 ISP 入侵、ARTEX AI 工具的實驗室弱點、Protopterus 間諜軟體，以及 AI 導入治理觀點。主題以 AI 相關攻擊與針對性惡意程式為主。",
+    "blind_spot": "來源僅提供摘要片段，沒有 CVE、CVSS 與 KEV 資料，沒有足夠資料驗證實際影響範圍與嚴重度，故全部標為 info（不代表低風險）。",
+    "ioc_note": "來源未提供任何 IOC，也未進行外部查核，無法給出 IOC 結論。",
     "actions": [
-      "[P0] 24 小時內:確認公司與員工 iPhone 已更新至最新 iOS,並以 MDM 檢查未更新裝置。",
-      "[P1] 3 天內:向韌體廠商確認 EDK II 漏洞(CVE-2026-97631)修補狀態,並取得 CVSS 與 KEV 資訊。",
-      "[P1] 3 天內:盤點 Docker Sandboxes 與第三方 agent kit 使用情形,評估是否輪替暴露的 API 金鑰。",
-      "[P2] 7 天內:對照 MSRC 三則 CVE 條目確認受影響元件(Chromium/Edge、SQLite、Mono)版本。"
+      "[P1] 3 日內：閱讀 Microsoft ISP 事件與 TZRat 完整原文，擷取可用 IOC 與偵測規則。",
+      "[P1] 3 日內：檢查伺服器是否有非預期 PHP shell 並審視伺服器間憑證。",
+      "[P2] 7 日內：向高風險使用者與行動裝置使用者提醒魚叉式釣魚與惡意 App 風險。"
     ]
-  }
+  },
+  "error": "Your request is invalid or could not be processed by the service"
 }
