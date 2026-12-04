@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-04",
+  "stats": {
+    "total": 12,
+    "high_risk": 3,
+    "cve_count": 6
+  },
+  "threat_level": "critical",
+  "sections": [
+    {
+      "id": "section-hunting",
+      "title": "威脅獵捕",
+      "icon": "🔍",
+      "cards": [
+        {
+          "anchor": "card-0",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "威脅獵捕",
+            "Agentic 防禦"
+          ],
+          "title": "The Good Chocolate",
+          "url": "https://blog.talosintelligence.com/the-good-chocolate/",
+          "source_name": "Cisco Talos Intelligence Blog",
+          "org": "Cisco Talos IR",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Talos 作者 Hazel 與 Nick Biasini 介紹在 agentic 防禦中最實用的防護欄（guardrails）與欺敵（deception）手法。",
+            "來源僅提供簡短摘要，沒有具體威脅、漏洞或 IOC 資訊，因此列為資訊性內容。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "閱讀原文，評估貴組織的 AI agent 是否已有防護欄與欺敵機制可借鏡。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-1",
+          "severity": "medium",
+          "severity_label": "MEDIUM",
+          "tags": [
+            "威脅獵捕",
+            "UAT-10147",
+            "入侵重建"
+          ],
+          "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+          "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+          "source_name": "Cisco Talos Intelligence Blog",
+          "org": "Cisco Talos IR",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Talos 重建了 UAT-10147 對一台越南政府伺服器的行動，內容涵蓋該組織的偵察、憑證攻擊，以及嘗試利用網頁應用程式與 ArcGIS 服務的過程。",
+            "來源摘要未提供 CVE、CVSS 或 IOC，無法判斷具體漏洞或影響範圍，嚴重度依有限資訊暫列中等。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "檢視對外網頁應用程式與 ArcGIS 服務的存取日誌，尋找異常偵察與大量登入失敗。",
+            "對暴露於網際網路的服務啟用多因素驗證與登入失敗告警。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        }
+      ]
+    },
+    {
+      "id": "section-vulnerability",
+      "title": "漏洞與修補",
+      "icon": "🛡️",
+      "cards": [
+        {
+          "anchor": "card-2",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "漏洞與修補",
+            "Azure",
+            "權限提升"
+          ],
+          "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+          "source_name": "Microsoft Security Response Center",
+          "org": "Microsoft",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Azure Portal 因輸入驗證不當，已授權的攻擊者可透過網路提升權限。",
+            "來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info（不代表低風險）。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "查閱 MSRC 公告確認是否需客戶端動作及修補狀態。"
+          ],
+          "cve_ids": [
+            "CVE-2026-69515"
+          ],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-3",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "漏洞與修補",
+            "Azure",
+            "遠端程式碼執行"
+          ],
+          "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+          "source_name": "Microsoft Security Response Center",
+          "org": "Microsoft",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Azure Center for SAP Solutions 存在授權不當問題，未經授權的攻擊者可透過網路執行程式碼。",
+            "來源未提供 CVSS、KEV 或利用狀態，無法驗證實際風險，故標為 info（不代表低風險）；因屬未授權遠端執行類型，建議優先查閱公告。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "盤點是否使用 Azure Center for SAP Solutions，並查閱 MSRC 公告確認修補或緩解方式。"
+          ],
+          "cve_ids": [
+            "CVE-2026-133300"
+          ],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-4",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "漏洞與修補",
+            "Copilot",
+            "權限提升"
+          ],
+          "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+          "source_name": "Microsoft Security Response Center",
+          "org": "Microsoft",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Microsoft Copilot 存在伺服器端請求偽造（SSRF）問題，已授權的攻擊者可透過網路提升權限。",
+            "來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "查閱 MSRC 公告確認影響範圍與是否需客戶端動作。"
+          ],
+          "cve_ids": [
+            "CVE-2026-118743"
+          ],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-5",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "漏洞與修補",
+            "Azure",
+            "權限提升"
+          ],
+          "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+          "source_name": "Microsoft Security Response Center",
+          "org": "Microsoft",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Azure API Management 存在授權不當問題，未經授權的攻擊者可透過網路提升權限。",
+            "來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info（不代表低風險）。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "確認組織是否使用 Azure API Management，並查閱 MSRC 公告了解修補狀態。"
+          ],
+          "cve_ids": [
+            "CVE-2026-139934"
+          ],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-6",
+          "severity": "high",
+          "severity_label": "HIGH",
+          "tags": [
+            "漏洞與修補",
+            "CISA KEV",
+            "Acronis"
+          ],
+          "title": "CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+          "source_name": "CISA Known Exploited Vulnerabilities Catalog",
+          "org": "CISA",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "CISA 將 Acronis Backup 的 cPanel & WHM 外掛與 Plesk 擴充功能中的授權不當漏洞列入 KEV，可導致敏感資訊外洩。",
+            "CISA 要求依廠商指示套用緩解措施，並遵循 BOD 26-04 與「Forensics Triage Requirements」；若無緩解措施則應停用該產品，且須評估各資產的網際網路暴露情形。來源未提供 CVSS。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "立即盤點 cPanel/WHM 與 Plesk 主機上的 Acronis Backup 外掛並依廠商指示緩解。",
+            "依 CISA 要求進行鑑識分流，檢視是否有敏感資訊外洩跡象。",
+            "若無可用緩解措施，評估停用該產品。"
+          ],
+          "cve_ids": [
+            "CVE-2026-87887"
+          ],
+          "cvss": "N/A",
+          "kev_status": "已列入 CISA KEV"
+        }
+      ]
+    },
+    {
+      "id": "section-other",
+      "title": "其他",
+      "icon": "📰",
+      "cards": [
+        {
+          "anchor": "card-7",
+          "severity": "critical",
+          "severity_label": "CRITICAL",
+          "tags": [
+            "其他",
+            "Linux 核心",
+            "Netfilter"
+          ],
+          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Linux 核心 Netfilter 連線追蹤存在嚴重漏洞（CVE-2026-139281），遠端攻擊者可用精心構造的 IPv6 流量繞過有狀態防火牆規則，存取原本應被封鎖的服務。Red Hat 評為 9.1，無需憑證或使用者互動。",
+            "僅在分片 IPv6 流量抵達存在漏洞的核心時才會觸發。來源未提及 KEV 狀態或實際利用情形。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "確認主機是否處理 IPv6 分片流量並使用受影響核心，查閱發行版安全公告取得修補。",
+            "在修補前，檢視邊界防火牆對 IPv6 分片的處置規則。"
+          ],
+          "cve_ids": [
+            "CVE-2026-139281"
+          ],
+          "cvss": "9.1",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-8",
+          "severity": "info",
+          "severity_label": "INFO",
+          "tags": [
+            "其他",
+            "週報",
+            "綜合情資"
+          ],
+          "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+          "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "本週綜合報導，提及犯罪者使用 AI 蒐集並整理被竊憑證、將惡意程式碼藏於少有人檢查之處，甚至以資安檢查作為誘餌。",
+            "來源僅提供開頭節錄，無法驗證標題中提到的各項細節，故列為資訊性內容。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "閱讀完整報導，挑選與自身環境相關的項目進一步評估。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-9",
+          "severity": "critical",
+          "severity_label": "CRITICAL",
+          "tags": [
+            "其他",
+            "工控",
+            "CODESYS"
+          ],
+          "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+          "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "CODESYS Control 是多家廠商 PLC 使用的執行環境，其嚴重漏洞允許攻擊者無需密碼、無需使用者操作即在控制器上執行程式碼，前提是能連到控制器的線上服務（用於程式設計與管理的介面）。",
+            "26 項受影響產品中，13 項已有修正版本。來源摘要未提供 CVE、CVSS 或 KEV 資訊。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "盤點使用 CODESYS Control 的 PLC，並確認其線上服務未暴露於不受信任網路。",
+            "對已有修正版本的產品安排更新，其餘依廠商指引採取隔離措施。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-10",
+          "severity": "medium",
+          "severity_label": "MEDIUM",
+          "tags": [
+            "其他",
+            "供應鏈",
+            "PyPI"
+          ],
+          "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+          "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Island 報告指出，針對 PyPI 的活躍行動自 2026 年 9 月 25 日起，共四波、八個惡意套件，採用名為 DevGating 的新技巧，以受害者的 Python 相依套件作為金鑰解鎖酬載，且持續改進規避手法。",
+            "來源摘要未列出套件名稱或 IOC。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "取得 Island 或原文列出的套件名稱後，比對內部相依清單與 CI 紀錄。",
+            "啟用相依套件鎖定與審查機制，避免未經審核的新套件進入建置。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        },
+        {
+          "anchor": "card-11",
+          "severity": "medium",
+          "severity_label": "MEDIUM",
+          "tags": [
+            "其他",
+            "供應鏈",
+            "MCP",
+            "加密貨幣竊取"
+          ],
+          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+          "source_name": "The Hacker News",
+          "org": "The Hacker News",
+          "published": "2026-12-03",
+          "paragraphs": [
+            "Apiiro 報告指出，GitHub 上偽裝成 Lighter 與 Aster 加密貨幣交易所工具的惡意 MCP 伺服器，會在 AI 程式碼代理（如 Claude、Cursor、Cline）啟動時於 Windows 上執行竊取程式與剪貼簿劫持程式。",
+            "使用者需先從 GitHub 複製並讓代理啟動該伺服器才會觸發。來源摘要未提供 IOC。"
+          ],
+          "advisory_title": "🔔 建議行動",
+          "advisory_actions": [
+            "僅使用來源可信的 MCP 伺服器，執行前先審查程式碼。",
+            "在隔離環境測試新的 MCP 伺服器，避免於存有加密資產或憑證的主機上直接執行。"
+          ],
+          "cve_ids": [],
+          "cvss": "N/A",
+          "kev_status": "未提及"
+        }
+      ]
+    }
+  ],
+  "analyst_note": {
+    "highlight": "今日最高風險為 Linux 核心 Netfilter IPv6 防火牆繞過（Red Hat 評 9.1）與 CODESYS Control 未授權遠端程式碼執行；另有 CISA KEV 收錄 Acronis Backup 授權不當漏洞，具已知被利用的依據。",
+    "blind_spot": "四則 MSRC 公告來源未提供 CVSS 與利用狀態，沒有足夠資料驗證其風險，因此標為 info（不代表低風險），其中 Azure Center for SAP Solutions 為未授權遠端執行類型，仍應優先查閱。CODESYS、PyPI、MCP 與 UAT-10147 等項目的摘要皆未提供 CVE、CVSS 或 IOC。",
+    "ioc_note": "來源資料未提供任何 IOC（IP、網域、雜湊、套件名稱），本日報未做外部 IOC 查核，無法就 IOC 下結論；KEV 狀態僅 Acronis 項目由 CISA 來源明確提供，其餘為未提及。",
+    "actions": [
+      "[P0] 24 小時內：盤點並依廠商指示緩解 Acronis Backup（cPanel/WHM、Plesk），並依 CISA 要求進行鑑識分流。",
+      "[P0] 24 小時內：確認 Linux 主機是否受 CVE-2026-139281 影響，並檢視 IPv6 分片流量的防火牆處置。",
+      "[P1] 3 天內：盤點 CODESYS Control PLC，確認線上服務不暴露並安排修正版本更新。",
+      "[P1] 3 天內：查閱四則 MSRC 公告確認 Azure 與 Copilot 的影響與修補狀態。",
+      "[P2] 1 週內：取得 PyPI 惡意套件與假 MCP 伺服器名稱，比對開發與 CI 環境，並檢討 MCP 伺服器引入流程。"
+    ]
+  }
+}
