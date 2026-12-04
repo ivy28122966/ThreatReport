@@ -34,14 +34,14 @@
       <div class="hero-eyebrow">☕ 今日威脅態勢 · 2026-12-04</div>
       <h1 class="hero-heading">2026-12-04 日報</h1>
       <p class="hero-desc">
-        本次彙整 12 則情資，其中 3 則屬高風險等級，
-        共涉及 6 項 CVE。
+        本次彙整 5 則情資，其中 2 則屬高風險等級，
+        共涉及 2 項 CVE。
       </p>
     </div>
     <div class="hero-stats">
-      <div class="stat-box"><div class="stat-num" style="color:var(--purple)">12</div><div class="stat-label">重點情資</div></div>
-      <div class="stat-box"><div class="stat-num" style="color:var(--orange)">3</div><div class="stat-label">高風險事件</div></div>
-      <div class="stat-box"><div class="stat-num" style="color:var(--red)">6</div><div class="stat-label">CVE</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--purple)">5</div><div class="stat-label">重點情資</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--orange)">2</div><div class="stat-label">高風險事件</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--red)">2</div><div class="stat-label">CVE</div></div>
     </div>
   </div>
 </section>
@@ -61,335 +61,6 @@
 <div class="main-column">
 
 
-<section class="report-section" id="section-hunting">
-  <div class="section-header">
-    <div class="section-icon" style="background:rgba(88,166,255,.16)">🔍</div>
-    <h2 class="section-title">威脅獵捕</h2>
-    <span class="section-count">2 則</span>
-  </div>
-
-  <div class="card-grid">
-  
-    <article id="card-0" class="card severity-info">
-      <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">威脅獵捕</span><span class="tag tag-info">Agentic 防禦</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://blog.talosintelligence.com/the-good-chocolate/" target="_blank" rel="noopener noreferrer">The Good Chocolate</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Cisco Talos Intelligence Blog</span>
-        <span class="separator">·</span>
-        <span>Cisco Talos IR</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Talos 作者 Hazel 與 Nick Biasini 介紹在 agentic 防禦中最實用的防護欄（guardrails）與欺敵（deception）手法。</p><p>來源僅提供簡短摘要，沒有具體威脅、漏洞或 IOC 資訊，因此列為資訊性內容。</p>
-      </div>
-
-      <div class="advisory-box advisory-info">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>閱讀原文，評估貴組織的 AI agent 是否已有防護欄與欺敵機制可借鏡。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://blog.talosintelligence.com/the-good-chocolate/" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-1" class="card severity-medium">
-      <div class="card-tags">
-        <span class="tag tag-medium">MEDIUM</span>
-        <span class="tag tag-info">威脅獵捕</span><span class="tag tag-info">UAT-10147</span><span class="tag tag-info">入侵重建</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/" target="_blank" rel="noopener noreferrer">Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Cisco Talos Intelligence Blog</span>
-        <span class="separator">·</span>
-        <span>Cisco Talos IR</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Talos 重建了 UAT-10147 對一台越南政府伺服器的行動，內容涵蓋該組織的偵察、憑證攻擊，以及嘗試利用網頁應用程式與 ArcGIS 服務的過程。</p><p>來源摘要未提供 CVE、CVSS 或 IOC，無法判斷具體漏洞或影響範圍，嚴重度依有限資訊暫列中等。</p>
-      </div>
-
-      <div class="advisory-box advisory-medium">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>檢視對外網頁應用程式與 ArcGIS 服務的存取日誌，尋找異常偵察與大量登入失敗。</li><li>對暴露於網際網路的服務啟用多因素驗證與登入失敗告警。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-  </div>
-
-  
-  
-</section>
-
-<section class="report-section" id="section-vulnerability">
-  <div class="section-header">
-    <div class="section-icon" style="background:rgba(88,166,255,.16)">🛡️</div>
-    <h2 class="section-title">漏洞與修補</h2>
-    <span class="section-count">5 則</span>
-  </div>
-
-  <div class="card-grid">
-  
-    <article id="card-2" class="card severity-info">
-      <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">漏洞與修補</span><span class="tag tag-info">Azure</span><span class="tag tag-info">權限提升</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515" target="_blank" rel="noopener noreferrer">CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Microsoft Security Response Center</span>
-        <span class="separator">·</span>
-        <span>Microsoft</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Azure Portal 因輸入驗證不當，已授權的攻擊者可透過網路提升權限。</p><p>來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info（不代表低風險）。</p>
-      </div>
-
-      <div class="advisory-box advisory-info">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>查閱 MSRC 公告確認是否需客戶端動作及修補狀態。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-3" class="card severity-info">
-      <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">漏洞與修補</span><span class="tag tag-info">Azure</span><span class="tag tag-info">遠端程式碼執行</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300" target="_blank" rel="noopener noreferrer">CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Microsoft Security Response Center</span>
-        <span class="separator">·</span>
-        <span>Microsoft</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Azure Center for SAP Solutions 存在授權不當問題，未經授權的攻擊者可透過網路執行程式碼。</p><p>來源未提供 CVSS、KEV 或利用狀態，無法驗證實際風險，故標為 info（不代表低風險）；因屬未授權遠端執行類型，建議優先查閱公告。</p>
-      </div>
-
-      <div class="advisory-box advisory-info">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>盤點是否使用 Azure Center for SAP Solutions，並查閱 MSRC 公告確認修補或緩解方式。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-4" class="card severity-info">
-      <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">漏洞與修補</span><span class="tag tag-info">Copilot</span><span class="tag tag-info">權限提升</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743" target="_blank" rel="noopener noreferrer">CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Microsoft Security Response Center</span>
-        <span class="separator">·</span>
-        <span>Microsoft</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Microsoft Copilot 存在伺服器端請求偽造（SSRF）問題，已授權的攻擊者可透過網路提升權限。</p><p>來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info。</p>
-      </div>
-
-      <div class="advisory-box advisory-info">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>查閱 MSRC 公告確認影響範圍與是否需客戶端動作。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-5" class="card severity-info">
-      <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">漏洞與修補</span><span class="tag tag-info">Azure</span><span class="tag tag-info">權限提升</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934" target="_blank" rel="noopener noreferrer">CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 Microsoft Security Response Center</span>
-        <span class="separator">·</span>
-        <span>Microsoft</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Azure API Management 存在授權不當問題，未經授權的攻擊者可透過網路提升權限。</p><p>來源未提供 CVSS、KEV 或利用狀態，無足夠資料評定風險等級，故標為 info（不代表低風險）。</p>
-      </div>
-
-      <div class="advisory-box advisory-info">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>確認組織是否使用 Azure API Management，並查閱 MSRC 公告了解修補狀態。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-6" class="card severity-high">
-      <div class="card-tags">
-        <span class="tag tag-high">HIGH</span>
-        <span class="tag tag-info">漏洞與修補</span><span class="tag tag-info">CISA KEV</span><span class="tag tag-info">Acronis</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer">CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 CISA Known Exploited Vulnerabilities Catalog</span>
-        <span class="separator">·</span>
-        <span>CISA</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>CISA 將 Acronis Backup 的 cPanel & WHM 外掛與 Plesk 擴充功能中的授權不當漏洞列入 KEV，可導致敏感資訊外洩。</p><p>CISA 要求依廠商指示套用緩解措施，並遵循 BOD 26-04 與「Forensics Triage Requirements」；若無緩解措施則應停用該產品，且須評估各資產的網際網路暴露情形。來源未提供 CVSS。</p>
-      </div>
-
-      <div class="advisory-box advisory-high">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>立即盤點 cPanel/WHM 與 Plesk 主機上的 Acronis Backup 外掛並依廠商指示緩解。</li><li>依 CISA 要求進行鑑識分流，檢視是否有敏感資訊外洩跡象。</li><li>若無可用緩解措施，評估停用該產品。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-  </div>
-
-  
-  
-  <div class="cve-table-wrap">
-    <table>
-      <thead>
-        <tr><th>CVE ID</th><th>廠商 / 產品</th><th>CVSS</th><th>KEV / 狀態</th><th>來源</th></tr>
-      </thead>
-      <tbody>
-        
-          
-          <tr>
-            <td><span class="cve-id">CVE-2026-69515</span></td>
-            <td>Microsoft</td>
-            <td><span class="cvss-badge">N/A</span></td>
-            <td>未提及</td>
-            <td><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515" target="_blank" rel="noopener noreferrer">Microsoft Security Response Center</a></td>
-          </tr>
-          
-        
-          
-          <tr>
-            <td><span class="cve-id">CVE-2026-133300</span></td>
-            <td>Microsoft</td>
-            <td><span class="cvss-badge">N/A</span></td>
-            <td>未提及</td>
-            <td><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300" target="_blank" rel="noopener noreferrer">Microsoft Security Response Center</a></td>
-          </tr>
-          
-        
-          
-          <tr>
-            <td><span class="cve-id">CVE-2026-118743</span></td>
-            <td>Microsoft</td>
-            <td><span class="cvss-badge">N/A</span></td>
-            <td>未提及</td>
-            <td><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743" target="_blank" rel="noopener noreferrer">Microsoft Security Response Center</a></td>
-          </tr>
-          
-        
-          
-          <tr>
-            <td><span class="cve-id">CVE-2026-139934</span></td>
-            <td>Microsoft</td>
-            <td><span class="cvss-badge">N/A</span></td>
-            <td>未提及</td>
-            <td><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934" target="_blank" rel="noopener noreferrer">Microsoft Security Response Center</a></td>
-          </tr>
-          
-        
-          
-          <tr>
-            <td><span class="cve-id">CVE-2026-87887</span></td>
-            <td>CISA</td>
-            <td><span class="cvss-badge">N/A</span></td>
-            <td>已列入 CISA KEV</td>
-            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" target="_blank" rel="noopener noreferrer">CISA Known Exploited Vulnerabilities Catalog</a></td>
-          </tr>
-          
-        
-      </tbody>
-    </table>
-  </div>
-  
-</section>
-
 <section class="report-section" id="section-other">
   <div class="section-header">
     <div class="section-icon" style="background:rgba(88,166,255,.16)">📰</div>
@@ -399,14 +70,14 @@
 
   <div class="card-grid">
   
-    <article id="card-7" class="card severity-critical">
+    <article id="card-0" class="card severity-high">
       <div class="card-tags">
-        <span class="tag tag-critical">CRITICAL</span>
-        <span class="tag tag-info">其他</span><span class="tag tag-info">Linux 核心</span><span class="tag tag-info">Netfilter</span>
+        <span class="tag tag-high">HIGH</span>
+        <span class="tag tag-info">已知遭利用漏洞</span><span class="tag tag-info">KEV</span><span class="tag tag-info">備份外掛</span>
       </div>
 
       <h3 class="card-title">
-        <a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html" target="_blank" rel="noopener noreferrer">Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</a>
+        <a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" target="_blank" rel="noopener noreferrer">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a>
       </h3>
 
       <div class="card-meta">
@@ -414,33 +85,33 @@
         <span class="separator">·</span>
         <span>The Hacker News</span>
         <span class="separator">·</span>
-        <span>2026-12-03</span>
+        <span>2026-12-04</span>
       </div>
 
       <div class="card-body">
-        <p>Linux 核心 Netfilter 連線追蹤存在嚴重漏洞（CVE-2026-139281），遠端攻擊者可用精心構造的 IPv6 流量繞過有狀態防火牆規則，存取原本應被封鎖的服務。Red Hat 評為 9.1，無需憑證或使用者互動。</p><p>僅在分片 IPv6 流量抵達存在漏洞的核心時才會觸發。來源未提及 KEV 狀態或實際利用情形。</p>
+        <p>依來源內容，CISA 已將影響 cPanel 與 WebHost Manager (WHM) 的 Acronis Backup 外掛，以及 Plesk for Linux 的 Acronis Backup 擴充套件的高嚴重性漏洞 CVE-2026-87887（CVSS 7.5）列入 KEV 目錄，理由是有遭積極利用的證據。</p><p>來源摘要在此處被截斷，因此漏洞類型、受影響版本與修補版本未能從提供的資料中確認。</p>
       </div>
 
-      <div class="advisory-box advisory-critical">
+      <div class="advisory-box advisory-high">
         <div class="advisory-title">🔔 建議行動</div>
         <ul>
-          <li>確認主機是否處理 IPv6 分片流量並使用受影響核心，查閱發行版安全公告取得修補。</li><li>在修補前，檢視邊界防火牆對 IPv6 分片的處置規則。</li>
+          <li>盤點 cPanel/WHM 與 Plesk for Linux 主機上是否安裝 Acronis Backup 外掛或擴充套件。</li><li>查閱 Acronis 官方公告確認受影響版本與修補版本，並儘速更新。</li><li>在確認修補前，檢視相關主機的存取與管理介面日誌是否有異常活動。</li>
         </ul>
       </div>
 
       <div class="card-footer">
-        <a class="read-more" href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+        <a class="read-more" href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
       </div>
     </article>
   
-    <article id="card-8" class="card severity-info">
+    <article id="card-1" class="card severity-medium">
       <div class="card-tags">
-        <span class="tag tag-info">INFO</span>
-        <span class="tag tag-info">其他</span><span class="tag tag-info">週報</span><span class="tag tag-info">綜合情資</span>
+        <span class="tag tag-medium">MEDIUM</span>
+        <span class="tag tag-info">資訊竊取</span><span class="tag tag-info">MaaS</span><span class="tag tag-info">歐洲餐旅業</span>
       </div>
 
       <h3 class="card-title">
-        <a href="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html" target="_blank" rel="noopener noreferrer">ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</a>
+        <a href="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html" target="_blank" rel="noopener noreferrer">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</a>
       </h3>
 
       <div class="card-meta">
@@ -452,29 +123,63 @@
       </div>
 
       <div class="card-body">
-        <p>本週綜合報導，提及犯罪者使用 AI 蒐集並整理被竊憑證、將惡意程式碼藏於少有人檢查之處，甚至以資安檢查作為誘餌。</p><p>來源僅提供開頭節錄，無法驗證標題中提到的各項細節，故列為資訊性內容。</p>
+        <p>研究人員揭露一條新的投遞鏈，用於向歐洲餐旅業散布資訊竊取與惡意軟體即服務（MaaS）平台 Lunex。</p><p>依來源引述，竊取程式不再以假冒 MSI 安裝檔出現，而是以高度混淆的 JScript 檔案，解出 PowerShell stager 及小型載入器。標題指出該活動假冒 Google Translate 擴充套件；其餘細節與 IOC 未包含在提供的摘要中。</p>
+      </div>
+
+      <div class="advisory-box advisory-medium">
+        <div class="advisory-title">🔔 建議行動</div>
+        <ul>
+          <li>提醒員工勿安裝來路不明的瀏覽器擴充套件，並以政策限制擴充套件安裝來源。</li><li>在端點偵測規則中關注由 JScript 啟動 PowerShell 的可疑行為鏈。</li>
+        </ul>
+      </div>
+
+      <div class="card-footer">
+        <a class="read-more" href="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+      </div>
+    </article>
+  
+    <article id="card-2" class="card severity-info">
+      <div class="card-tags">
+        <span class="tag tag-info">INFO</span>
+        <span class="tag tag-info">MFA</span><span class="tag tag-info">帳號接管</span><span class="tag tag-info">網路研討會</span>
+      </div>
+
+      <h3 class="card-title">
+        <a href="https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html" target="_blank" rel="noopener noreferrer">How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</a>
+      </h3>
+
+      <div class="card-meta">
+        <span>📰 The Hacker News</span>
+        <span class="separator">·</span>
+        <span>The Hacker News</span>
+        <span class="separator">·</span>
+        <span>2026-12-03</span>
+      </div>
+
+      <div class="card-body">
+        <p>此為網路研討會宣傳性內容，指出部署 MFA 不代表能免於帳號接管；攻擊者利用 AI 製作釣魚套件、進行語音釣魚並誘騙使用者交出存取權，這些手法並非全新，只是 AI 使其更快、更易擴大規模。</p><p>來源未提供具體漏洞、IOC 或可驗證的事件細節。</p>
       </div>
 
       <div class="advisory-box advisory-info">
         <div class="advisory-title">🔔 建議行動</div>
         <ul>
-          <li>閱讀完整報導，挑選與自身環境相關的項目進一步評估。</li>
+          <li>檢視 MFA 防護範圍，針對釣魚與語音釣魚情境加強員工訓練與帳號異常登入監控。</li>
         </ul>
       </div>
 
       <div class="card-footer">
-        <a class="read-more" href="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+        <a class="read-more" href="https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
       </div>
     </article>
   
-    <article id="card-9" class="card severity-critical">
+    <article id="card-3" class="card severity-info">
       <div class="card-tags">
-        <span class="tag tag-critical">CRITICAL</span>
-        <span class="tag tag-info">其他</span><span class="tag tag-info">工控</span><span class="tag tag-info">CODESYS</span>
+        <span class="tag tag-info">INFO</span>
+        <span class="tag tag-info">漏洞管理</span><span class="tag tag-info">修補延遲</span><span class="tag tag-info">緩解措施</span>
       </div>
 
       <h3 class="card-title">
-        <a href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html" target="_blank" rel="noopener noreferrer">Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</a>
+        <a href="https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html" target="_blank" rel="noopener noreferrer">Patches Take Weeks, Here's What to Do Until Then</a>
       </h3>
 
       <div class="card-meta">
@@ -486,86 +191,52 @@
       </div>
 
       <div class="card-body">
-        <p>CODESYS Control 是多家廠商 PLC 使用的執行環境，其嚴重漏洞允許攻擊者無需密碼、無需使用者操作即在控制器上執行程式碼，前提是能連到控制器的線上服務（用於程式設計與管理的介面）。</p><p>26 項受影響產品中，13 項已有修正版本。來源摘要未提供 CVE、CVSS 或 KEV 資訊。</p>
+        <p>此文討論新漏洞公布後，修補通常仍需數週，曝險從修補前就已開始。來源引述 Verizon 2026 資料外洩調查報告，指出利用漏洞已成為最常見的入侵途徑。</p><p>提供的摘要被截斷，未列出具體漏洞或緩解步驟。</p>
+      </div>
+
+      <div class="advisory-box advisory-info">
+        <div class="advisory-title">🔔 建議行動</div>
+        <ul>
+          <li>建立修補前的臨時緩解流程，例如縮減曝險面與強化監控，並明訂負責人與時限。</li>
+        </ul>
+      </div>
+
+      <div class="card-footer">
+        <a class="read-more" href="https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+      </div>
+    </article>
+  
+    <article id="card-4" class="card severity-critical">
+      <div class="card-tags">
+        <span class="tag tag-critical">CRITICAL</span>
+        <span class="tag tag-info">遠端程式碼執行</span><span class="tag tag-info">公開 PoC</span><span class="tag tag-info">vBulletin</span>
+      </div>
+
+      <h3 class="card-title">
+        <a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html" target="_blank" rel="noopener noreferrer">Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</a>
+      </h3>
+
+      <div class="card-meta">
+        <span>📰 The Hacker News</span>
+        <span class="separator">·</span>
+        <span>The Hacker News</span>
+        <span class="separator">·</span>
+        <span>2026-12-03</span>
+      </div>
+
+      <div class="card-body">
+        <p>來源指出 vBulletin 存在嚴重漏洞 CVE-2026-137330（名為 vBulletin2Shell），未經驗證者即可在自架論壇伺服器上執行作業系統指令。該漏洞已於 11 月 19 日更新中修復，研究員 Duarte Santos 於週二發表完整分析，PoC 已公開。</p><p>來源摘要稱截至該段文字尚無已確認的利用攻擊，但後續內容被截斷；CVSS 與 KEV 狀態未提供。</p>
       </div>
 
       <div class="advisory-box advisory-critical">
         <div class="advisory-title">🔔 建議行動</div>
         <ul>
-          <li>盤點使用 CODESYS Control 的 PLC，並確認其線上服務未暴露於不受信任網路。</li><li>對已有修正版本的產品安排更新，其餘依廠商指引採取隔離措施。</li>
+          <li>確認自架 vBulletin 是否已套用 11 月 19 日（或之後）的更新，未更新者優先修補。</li><li>檢查論壇伺服器日誌與網頁目錄是否有異常請求或可疑檔案。</li>
         </ul>
       </div>
 
       <div class="card-footer">
-        <a class="read-more" href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-10" class="card severity-medium">
-      <div class="card-tags">
-        <span class="tag tag-medium">MEDIUM</span>
-        <span class="tag tag-info">其他</span><span class="tag tag-info">供應鏈</span><span class="tag tag-info">PyPI</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html" target="_blank" rel="noopener noreferrer">8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 The Hacker News</span>
-        <span class="separator">·</span>
-        <span>The Hacker News</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Island 報告指出，針對 PyPI 的活躍行動自 2026 年 9 月 25 日起，共四波、八個惡意套件，採用名為 DevGating 的新技巧，以受害者的 Python 相依套件作為金鑰解鎖酬載，且持續改進規避手法。</p><p>來源摘要未列出套件名稱或 IOC。</p>
-      </div>
-
-      <div class="advisory-box advisory-medium">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>取得 Island 或原文列出的套件名稱後，比對內部相依清單與 CI 紀錄。</li><li>啟用相依套件鎖定與審查機制，避免未經審核的新套件進入建置。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
-      </div>
-    </article>
-  
-    <article id="card-11" class="card severity-medium">
-      <div class="card-tags">
-        <span class="tag tag-medium">MEDIUM</span>
-        <span class="tag tag-info">其他</span><span class="tag tag-info">供應鏈</span><span class="tag tag-info">MCP</span><span class="tag tag-info">加密貨幣竊取</span>
-      </div>
-
-      <h3 class="card-title">
-        <a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html" target="_blank" rel="noopener noreferrer">Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</a>
-      </h3>
-
-      <div class="card-meta">
-        <span>📰 The Hacker News</span>
-        <span class="separator">·</span>
-        <span>The Hacker News</span>
-        <span class="separator">·</span>
-        <span>2026-12-03</span>
-      </div>
-
-      <div class="card-body">
-        <p>Apiiro 報告指出，GitHub 上偽裝成 Lighter 與 Aster 加密貨幣交易所工具的惡意 MCP 伺服器，會在 AI 程式碼代理（如 Claude、Cursor、Cline）啟動時於 Windows 上執行竊取程式與剪貼簿劫持程式。</p><p>使用者需先從 GitHub 複製並讓代理啟動該伺服器才會觸發。來源摘要未提供 IOC。</p>
-      </div>
-
-      <div class="advisory-box advisory-medium">
-        <div class="advisory-title">🔔 建議行動</div>
-        <ul>
-          <li>僅使用來源可信的 MCP 伺服器，執行前先審查程式碼。</li><li>在隔離環境測試新的 MCP 伺服器，避免於存有加密資產或憑證的主機上直接執行。</li>
-        </ul>
-      </div>
-
-      <div class="card-footer">
-        <a class="read-more" href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
+        <a class="read-more" href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html" target="_blank" rel="noopener noreferrer">閱讀完整報告 →</a>
       </div>
     </article>
   
@@ -582,11 +253,21 @@
         
           
           <tr>
-            <td><span class="cve-id">CVE-2026-139281</span></td>
+            <td><span class="cve-id">CVE-2026-87887</span></td>
             <td>The Hacker News</td>
-            <td><span class="cvss-badge">9.1</span></td>
+            <td><span class="cvss-badge">7.5</span></td>
+            <td>已列入 CISA KEV（依來源）</td>
+            <td><a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" target="_blank" rel="noopener noreferrer">The Hacker News</a></td>
+          </tr>
+          
+        
+          
+          <tr>
+            <td><span class="cve-id">CVE-2026-137330</span></td>
+            <td>The Hacker News</td>
+            <td><span class="cvss-badge">N/A</span></td>
             <td>未提及</td>
-            <td><a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html" target="_blank" rel="noopener noreferrer">The Hacker News</a></td>
+            <td><a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html" target="_blank" rel="noopener noreferrer">The Hacker News</a></td>
           </tr>
           
         
@@ -606,14 +287,14 @@
     </div>
   </div>
 
-  <p><strong>當日重點：</strong>今日最高風險為 Linux 核心 Netfilter IPv6 防火牆繞過（Red Hat 評 9.1）與 CODESYS Control 未授權遠端程式碼執行；另有 CISA KEV 收錄 Acronis Backup 授權不當漏洞，具已知被利用的依據。</p>
-  <p><strong>防禦盲點：</strong>四則 MSRC 公告來源未提供 CVSS 與利用狀態，沒有足夠資料驗證其風險，因此標為 info（不代表低風險），其中 Azure Center for SAP Solutions 為未授權遠端執行類型，仍應優先查閱。CODESYS、PyPI、MCP 與 UAT-10147 等項目的摘要皆未提供 CVE、CVSS 或 IOC。</p>
-  <p><strong>IOC 偵測與獵捕意義：</strong>來源資料未提供任何 IOC（IP、網域、雜湊、套件名稱），本日報未做外部 IOC 查核，無法就 IOC 下結論；KEV 狀態僅 Acronis 項目由 CISA 來源明確提供，其餘為未提及。</p>
+  <p><strong>當日重點：</strong>Acronis Backup 外掛漏洞 CVE-2026-87887 已被 CISA 列入 KEV 並有遭利用證據；vBulletin CVE-2026-137330 已有公開 PoC 可達未驗證遠端程式碼執行，皆應優先處理。</p>
+  <p><strong>防禦盲點：</strong>來源摘要多被截斷，缺少受影響版本、攻擊手法細節與 vBulletin 的 CVSS／KEV 資料；沒有足夠資料驗證這些項目。Lunex 的風險等級為依有限資料的判斷。</p>
+  <p><strong>IOC 偵測與獵捕意義：</strong>來源未提供任何 IOC，也未執行外部查核，因此 IOC 狀態為未提及，無法據此做偵測比對。</p>
 
   
   <p><strong>優先行動清單：</strong></p>
   <ol class="action-list">
-    <li>[P0] 24 小時內：盤點並依廠商指示緩解 Acronis Backup（cPanel/WHM、Plesk），並依 CISA 要求進行鑑識分流。</li><li>[P0] 24 小時內：確認 Linux 主機是否受 CVE-2026-139281 影響，並檢視 IPv6 分片流量的防火牆處置。</li><li>[P1] 3 天內：盤點 CODESYS Control PLC，確認線上服務不暴露並安排修正版本更新。</li><li>[P1] 3 天內：查閱四則 MSRC 公告確認 Azure 與 Copilot 的影響與修補狀態。</li><li>[P2] 1 週內：取得 PyPI 惡意套件與假 MCP 伺服器名稱，比對開發與 CI 環境，並檢討 MCP 伺服器引入流程。</li>
+    <li>[P0] 24 小時內：盤點並修補或緩解 Acronis Backup 外掛／擴充套件，並檢視相關日誌。</li><li>[P0] 24 小時內：確認 vBulletin 已更新至 11 月 19 日之後的修補版本並檢查是否有入侵跡象。</li><li>[P1] 3 天內：對 Lunex 相關行為（JScript 啟動 PowerShell）建立端點偵測，並管控瀏覽器擴充套件安裝。</li><li>[P1] 1 週內：檢討 MFA 釣魚情境與修補前的臨時緩解流程。</li>
   </ol>
   
 </section>
@@ -628,46 +309,18 @@
   <ul class="tree-list">
     
     <li class="tree-section-node is-open">
-      <a class="tree-section-link" href="#section-hunting">🔍 威脅獵捕</a>
-      <ul class="tree-card-list">
-        
-        <li><a class="tree-card-link" href="#card-0">The Good Chocolate</a></li>
-        
-        <li><a class="tree-card-link" href="#card-1">Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain</a></li>
-        
-      </ul>
-    </li>
-    
-    <li class="tree-section-node is-open">
-      <a class="tree-section-link" href="#section-vulnerability">🛡️ 漏洞與修補</a>
-      <ul class="tree-card-list">
-        
-        <li><a class="tree-card-link" href="#card-2">CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability</a></li>
-        
-        <li><a class="tree-card-link" href="#card-3">CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability</a></li>
-        
-        <li><a class="tree-card-link" href="#card-4">CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability</a></li>
-        
-        <li><a class="tree-card-link" href="#card-5">CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability</a></li>
-        
-        <li><a class="tree-card-link" href="#card-6">CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability</a></li>
-        
-      </ul>
-    </li>
-    
-    <li class="tree-section-node is-open">
       <a class="tree-section-link" href="#section-other">📰 其他</a>
       <ul class="tree-card-list">
         
-        <li><a class="tree-card-link" href="#card-7">Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</a></li>
+        <li><a class="tree-card-link" href="#card-0">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a></li>
         
-        <li><a class="tree-card-link" href="#card-8">ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</a></li>
+        <li><a class="tree-card-link" href="#card-1">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</a></li>
         
-        <li><a class="tree-card-link" href="#card-9">Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</a></li>
+        <li><a class="tree-card-link" href="#card-2">How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</a></li>
         
-        <li><a class="tree-card-link" href="#card-10">8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</a></li>
+        <li><a class="tree-card-link" href="#card-3">Patches Take Weeks, Here's What to Do Until Then</a></li>
         
-        <li><a class="tree-card-link" href="#card-11">Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</a></li>
+        <li><a class="tree-card-link" href="#card-4">Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</a></li>
         
       </ul>
     </li>
